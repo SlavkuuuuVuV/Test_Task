@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: c8116403fbb4e9548935de3156739fd5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - gridPrefab: {instanceID: 0}
+  - boardParametrs: {fileID: 11400000, guid: 7f90e8319222a4b4fb62a8fc9da0ca7f, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

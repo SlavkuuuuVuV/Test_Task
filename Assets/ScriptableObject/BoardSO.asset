@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a32bfc467fd6e074fad3ef64585b3818, type: 3}
+  m_Name: BoardSO
+  m_EditorClassIdentifier: Assembly-CSharp::SceneScriptableObject
+  GridPrefab: {fileID: 2228792587705850292, guid: c09188d85f71dda4ea7d6a73e1225965, type: 3}
+  sizeByX: 15
+  sizeByY: 15
+  RedCube: {fileID: 6187780546743240898, guid: 493efd7ca8f2a4f4ab9881c482d1988e, type: 3}
+  BlueCube: {fileID: 6961063467472807046, guid: 4322f8c8cd629bb4ba81dcdcc4b57a8c, type: 3}
+  Triangle: {fileID: 4138229745626651452, guid: 7de0fa3f5592bc04c9776c0284fc8bbc, type: 3}
