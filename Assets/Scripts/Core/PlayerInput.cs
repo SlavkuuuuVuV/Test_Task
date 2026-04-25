@@ -1,7 +1,4 @@
-using DG.Tweening;
-using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class PlayerInput : MonoBehaviour
 {
@@ -25,7 +22,6 @@ private void Swipe()
     Vector2 endPos = Input.mousePosition;
     Vector2 delta = endPos - startPos;
     
-    // minSwipeDistance задай в инспекторе (например, 50)
     if (delta.magnitude > 50) 
     {
         Vector2Int direction = Vector2Int.zero;
@@ -35,7 +31,6 @@ private void Swipe()
         else 
             direction = delta.y > 0 ? Vector2Int.up : Vector2Int.down;
 
-        // ВЫЗЫВАЕМ ДВИЖЕНИЕ
         sceneMaker.OnSwipe(direction);
     }
 }
